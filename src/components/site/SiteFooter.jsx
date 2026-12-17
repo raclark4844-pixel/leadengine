@@ -56,7 +56,19 @@ export default function SiteFooter() {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col gap-3 border-t border-line pt-6 text-xs text-faint sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-8 text-sm text-muted-foreground">
+          <p>
+            Part of{" "}
+            <a href="https://www.demoretechnologysolutions.com/" target="_blank" rel="noopener" className="text-volt underline underline-offset-4">
+              Demore Technology Solutions
+            </a>
+            {" · "}
+            <a href="https://storm-scope.com/" target="_blank" rel="noopener" className="text-volt underline underline-offset-4">
+              Storm Scope
+            </a>
+          </p>
+        </div>
+        <div className="mt-6 flex flex-col gap-3 border-t border-line pt-6 text-xs text-faint sm:flex-row sm:items-center sm:justify-between">
           <p>© {new Date().getFullYear()} {SITE.name}. {SITE.cityLine}.</p>
           <p className="max-w-xl">No invented revenue, borrowed logos, fake testimonials, or fabricated traffic and lead numbers.</p>
         </div>
